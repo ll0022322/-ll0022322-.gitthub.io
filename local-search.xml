@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>你好，世界</title>
+    <link href="/2026/12/08/hello-world/"/>
+    <url>/2026/12/08/hello-world/</url>
+    
+    <content type="html"><![CDATA[<p>这是「我的一次尝试」的第一篇文章。</p><span id="more"></span><h2 id="为什么写博客"><a href="#为什么写博客" class="headerlink" title="为什么写博客"></a>为什么写博客</h2><p>想给散落的想法找一个能沉淀下来的地方。朋友圈太轻，笔记软件太私密，而博客刚好——既公开，又不必讨好算法。</p><h2 id="这个博客是怎么来的"><a href="#这个博客是怎么来的" class="headerlink" title="这个博客是怎么来的"></a>这个博客是怎么来的</h2><p>整个过程其实很简单：</p><ol><li>用 <strong>Hexo</strong> 在本地生成静态站点</li><li>用 <strong>GitHub Pages</strong> 免费托管</li><li>写 Markdown，一条命令发布</li></ol><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs bash">hexo new <span class="hljs-string">&quot;文章标题&quot;</span>    <span class="hljs-comment"># 新建文章</span><br>hexo generate          <span class="hljs-comment"># 生成静态文件</span><br>hexo server            <span class="hljs-comment"># 本地预览 http://localhost:4000</span><br>hexo deploy            <span class="hljs-comment"># 发布上线</span><br></code></pre></td></tr></table></figure><p>之后会慢慢往这里填东西。如果你正好路过，欢迎留言。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>生活</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>随笔</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  
+</search>
