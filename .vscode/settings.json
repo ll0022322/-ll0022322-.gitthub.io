@@ -1,0 +1,31 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 2000,
+  "editor.wordWrap": "on",
+  "editor.fontSize": 15,
+  "editor.lineHeight": 1.6,
+
+  "markdown.preview.breaks": true,
+  "markdown.preview.fontSize": 15,
+  "markdown.preview.lineHeight": 1.7,
+  "markdown.preview.scrollPreviewWithEditor": true,
+  "markdown.extension.toc.levels": "2..6",
+  "markdown.extension.preview.autoShowPreviewToSide": true,
+
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/public": true,
+    "**/.deploy_git": true,
+    "**/package-lock.json": true
+  },
+  "files.exclude": {
+    "**/.deploy_git": true,
+    "**/db.json": true
+  },
+  "explorer.sortOrder": "type",
+
+  "python.createEnvironment.trigger": "off",
+  "python.terminal.activateEnvironment": false
+}

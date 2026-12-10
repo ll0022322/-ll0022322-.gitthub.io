@@ -1,4 +1,4 @@
-# 守候仓库改名，就绪后自动发布到 GitHub Pages
+﻿# 守候仓库改名，就绪后自动发布到 GitHub Pages
 $ErrorActionPreference = 'Continue'
 Set-Location $PSScriptRoot
 

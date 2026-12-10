@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "① 本地预览（http://localhost:4000）",
+      "type": "shell",
+      "command": "node",
+      "args": ["node_modules/hexo-cli/bin/hexo", "server", "--port", "4000"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "② 重新生成静态文件",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "node .\\node_modules\\hexo-cli\\bin\\hexo clean; node .\\node_modules\\hexo-cli\\bin\\hexo generate"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "③ 发布到 GitHub Pages",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "deploy.ps1"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
